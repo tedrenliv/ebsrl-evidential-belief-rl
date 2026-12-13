@@ -5,4 +5,5 @@ authors:
   - family-names: Ren
     given-names: Jun
     affiliation: "Liverpool Logistics, Offshore and Marine (LOOM) Research Institute, Liverpool John Moores University"
+license: MIT
 # Add doi, repository-code and version here after the first release (for example via Zenodo).

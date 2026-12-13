@@ -52,5 +52,4 @@ one to 1e-9 along random trajectories, and every result in this repository was g
 
 ## Licence and citation
 
-No licence file is included yet. Add one before making the repository public (for example MIT or BSD-3-Clause).
-See `CITATION.cff` for how to cite once the paper is published.
+Released under the MIT licence (see `LICENSE`). See `CITATION.cff` for how to cite once the paper is published.
