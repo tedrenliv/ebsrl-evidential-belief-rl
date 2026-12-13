@@ -4,9 +4,6 @@ Code, tests and per-seed results behind the numbers, tables and figures of the r
 *Evidential Belief-State Reinforcement Learning for Resilient Sequential Decision-Making Under Uncertainty*
 (Sections 4 and 5 and the Supplementary Material).
 
-The port-disruption case study is **synthetic**. No historical, terminal or third-party data are used, and none are
-needed to reproduce the results. The parameters are illustrative and were not calibrated to operational records.
-
 ## Layout
 
 | Path | Content |
